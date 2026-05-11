@@ -1,0 +1,10 @@
+.env
+google-sheets-api.json
+products.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/

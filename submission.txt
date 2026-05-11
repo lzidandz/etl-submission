@@ -1,0 +1,18 @@
+# Menjalankan skrip utama
+- Untuk Linux/MacOS
+python3 main.py
+- Untuk Windows
+py main.py
+
+# Menjalankan unit test pada folder tests
+- Untuk Linux/MacOS
+python3 -m pytest tests/
+- Untuk Windows
+py -m pytest tests/
+
+# Menjalankan test coverage pada folder tests
+coverage run -m pytest tests/
+coverage report
+
+# Url Google Sheets:
+https://docs.google.com/spreadsheets/d/1pX6EOflaLimBKR5bsLdZzNpKpHLJplnlyxrFQoiJyMI/edit
